@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ 
+
+
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>🌤️ Weather Dashboard</h1>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-box">
+      <input type="text" id="search_input" placeholder="Enter city name" />
+      <button id="search_btn">Search</button>
+    </div>
+
+    <!-- Current Weather Display -->
+    <div class="weather-card" id="temperature_display">
+      <h2 id="city_name">City Name</h2>
+      <img id="weatherImg" src="https://img.icons8.com/fluency/96/partly-cloudy-day.png" alt="Weather Icon" />
+      <div class="temp" id="temp">--°C</div>
+      <div id="description">Weather Description</div>
+    </div>
+
+    <h2 class="forecast-heading" id="forecast_heading" style="display:none;">5-Day Forecast</h2>
+<div class="forecast" id="Future_data" style="display:none;">
+  <!-- Forecast Cards will be injected here -->
+</div>
+
+
+  <script src="index.js"></script>
+</body>
+</html>
